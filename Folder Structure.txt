@@ -1,0 +1,13 @@
+order-management-system/
+│
+├── index.php
+├── dashboard.html
+├── app.js
+├── config/
+│   └── database.php
+├── models/
+│   ├── Customer.php
+│   ├── Product.php
+│   ├── Order.php
+│   └── OrderItem.php
+└── README.md

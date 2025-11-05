@@ -1,0 +1,23 @@
+C:\xampp\htdocs\order-management-system\
+│
+├── index.php
+├── login.php
+├── dashboard.php
+├── logout.php
+├── config/
+│   └── database.php
+├── models/
+│   ├── User.php
+│   ├── Customer.php
+│   ├── Product.php
+│   ├── Order.php
+│   └── OrderItem.php
+├── includes/
+│   ├── auth.php
+│   └── header.php
+├── assets/
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── app.js
+└── database_setup.sql
